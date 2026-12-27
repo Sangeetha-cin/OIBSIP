@@ -1,0 +1,23 @@
+# Car Price Prediction with Machine Learning
+
+## Description
+Oasis Infobyte Internship (OIBSIP) — Data Science track regression project that predicts the selling price of used cars based on features such as car brand, manufacturing year, mileage, fuel type, and transmission using the CarDekho Vehicle Dataset from Kaggle.
+
+## Tech Stack
+- Python
+- NumPy, Pandas
+- Matplotlib, Seaborn
+- Scikit-learn
+- JupyterLab / Jupyter Notebook
+
+## Objectives & Workflow
+- Explore and understand the car price dataset.
+- Clean missing and duplicate records.
+- Calculate car age and extract car brands.
+- Visualize relationships between car features and selling prices.
+- Train, evaluate, and compare regression models.
+- Identify key features influencing car prices.
+
+## Files in This Folder
+- `Car_Price_Prediction_Using_ML.ipynb` (notebook with saved outputs)
+- `README.md`
